@@ -1,5 +1,8 @@
 # E-commerce Delivery Performance Analysis
 
+## Project Objective
+To use data analysis to identify operational patterns, interpret business problems, and develop data-driven recommendations for improving e-commerce delivery performance.
+
 ## Project Overview
 An exploratory data analysis project focused on understanding e-commerce delivery performance using Python. The project investigates delivery delays, seller dispatch patterns, delivery-stage durations, and regional differences to identify operational issues and generate business recommendations.
 
@@ -67,6 +70,3 @@ ecommerce-delivery-performance-analysis/
 ├── README.md
 └── requirements.txt
 ```
-
-## Project Objective
-To use data analysis to identify operational patterns, interpret business problems, and develop data-driven recommendations for improving e-commerce delivery performance.
