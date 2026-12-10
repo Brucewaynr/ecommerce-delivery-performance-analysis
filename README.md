@@ -39,7 +39,22 @@ Source: [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/da
 - Orders classified as having late dispatch had a 24.40% late-delivery rate, compared with 6.49% for orders with on-time or early dispatch.
 - Identified transit as the longest delivery stage, with a median duration of approximately 7.10 days.
 - Observed differences in late-delivery rates across customer destination states.
+## Visualizations
 
+### 1. Order Status Distribution
+![Order Status Distribution](visuals/order_status_distribution.png)
+
+### 2. Customer Delivery Delay
+![Customer Delivery Delay](visuals/customer_delivery_delay.png)
+
+### 3. State-wise Late Delivery
+![State-wise Late Delivery](visuals/state_wise_late_delivery.png)
+
+### 4. Delivery Stage Duration
+![Delivery Stage Duration](visuals/delivery_stage_duration.png)
+
+### 5. Dispatch vs Customer Delivery
+![Dispatch vs Customer Delivery](visuals/dispatch_vs_delivery.png)
 ## Business Recommendations
 - Implement seller dispatch monitoring to identify orders at risk of missing shipping deadlines.
 - Investigate transit delays and evaluate carrier and route performance.
@@ -65,6 +80,11 @@ ecommerce-delivery-performance-analysis/
 ├── reports/
 │
 ├── visuals/
+ order_status_distribution.png
+├── customer_delivery_delay.png
+├── state_wise_late_delivery.png
+├── delivery_stage_duration.png
+└── dispatch_vs_delivery.png
 │
 ├── .gitignore
 ├── README.md
